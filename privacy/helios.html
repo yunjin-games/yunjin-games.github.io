@@ -16,13 +16,16 @@
   #delete-your-data { scroll-margin-top: 16px; }
   .updated { color: #57606a; font-size: .92em; }
   code { background: #eef1f4; padding: 1px 5px; border-radius: 4px; }
-  nav.langs { font-size: .95em; margin: 0 0 18px; color: #57606a; }
-  nav.langs a { margin-right: 10px; }
+  nav.langs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+  nav.langs a { padding: 5px 14px; border: 1px solid #d0d7de; border-radius: 16px; color: #1b1f24; text-decoration: none; font-size: .95em; }
+  nav.langs a.on { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+  .js section.policy[hidden] { display: none; }
 </style>
 </head>
 <body>
 <h1>HELIOS: FRONTIER VR &mdash; Privacy Policy</h1>
 <p class="by">Yunjin Games &middot; Meta Quest &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
+<nav class="langs" id="langs"><a href="#en" hreflang="en">English</a> <a href="#ko" hreflang="ko">한국어</a> <a href="#ja" hreflang="ja">日本語</a> <a href="#de" hreflang="de">Deutsch</a> <a href="#fr" hreflang="fr">Français</a> <a href="#es" hreflang="es">Español</a></nav>
 
   <section class="summary" lang="en">
     <h2>Summary: what the App collects, how it is used, and how to delete it</h2>
@@ -35,7 +38,7 @@
     </ul>
   </section>
 
-<section lang="en" data-label="English">
+<section class="policy" id="en" lang="en" data-label="English">
     <h2 class="lang">Privacy Policy &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">Last updated: December 18, 2026</p>
     <p>This policy applies to <strong>HELIOS: FRONTIER VR</strong> ("the App"), a single-player cockpit space-combat game for Meta Quest developed by Yunjin Games ("the Developer"). The App is sold on the Meta Horizon Store. It has no ads and no in-app purchases.</p>
@@ -86,11 +89,10 @@
     <h3>11. Contact</h3>
     <p>Yunjin Games &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
-<nav class="langs">Other languages: <a href="#ko">한국어</a> <a href="#ja">日本語</a> <a href="#de">Deutsch</a> <a href="#fr">Français</a> <a href="#es">Español</a></nav>
 
     
   
-  <section id="ko" lang="ko" data-label="한국어">
+  <section class="policy" id="ko" lang="ko" data-label="한국어">
     <h2 class="lang">개인정보처리방침 &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">최종 수정: 2026년 12월 18일</p>
     <p>이 방침은 윤진게임즈(이하 「개발자」)가 메타 퀘스트용으로 만든 1인용 조종석 우주 전투 게임 <strong>HELIOS: FRONTIER VR</strong>(이하 「앱」)에 적용됩니다. 앱은 Meta Horizon Store 에서 판매되며, 광고와 앱 내 구매가 없습니다.</p>
@@ -141,7 +143,7 @@
     <h3>11. 문의</h3>
     <p>윤진게임즈 &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
-  <section id="ja" lang="ja" data-label="日本語">
+  <section class="policy" id="ja" lang="ja" data-label="日本語">
     <h2 class="lang">プライバシーポリシー &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">最終更新日：2026年12月18日</p>
     <p>このポリシーは、Yunjin Games（以下「開発者」）が Meta Quest 向けに開発した一人用のコックピット宇宙戦闘ゲーム <strong>HELIOS: FRONTIER VR</strong>（以下「本アプリ」）に適用されます。本アプリは Meta Horizon Store で販売されており、広告もアプリ内課金もありません。</p>
@@ -192,7 +194,7 @@
     <h3>11. お問い合わせ</h3>
     <p>Yunjin Games &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
-  <section id="de" lang="de" data-label="Deutsch">
+  <section class="policy" id="de" lang="de" data-label="Deutsch">
     <h2 class="lang">Datenschutzerklärung &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">Zuletzt aktualisiert: 18. Dezember 2026</p>
     <p>Diese Erklärung gilt für <strong>HELIOS: FRONTIER VR</strong> („die App“), ein Einzelspieler-Weltraumkampfspiel im Cockpit für Meta Quest, entwickelt von Yunjin Games („der Entwickler“). Die App wird im Meta Horizon Store verkauft. Sie enthält keine Werbung und keine In-App-Käufe.</p>
@@ -243,7 +245,7 @@
     <h3>11. Kontakt</h3>
     <p>Yunjin Games &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
-  <section id="fr" lang="fr" data-label="Français">
+  <section class="policy" id="fr" lang="fr" data-label="Français">
     <h2 class="lang">Politique de confidentialité &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">Dernière mise à jour : 18 décembre 2026</p>
     <p>Cette politique s’applique à <strong>HELIOS: FRONTIER VR</strong> (« l’Application »), un jeu solo de combat spatial en cockpit pour Meta Quest, développé par Yunjin Games (« le Développeur »). L’Application est vendue sur le Meta Horizon Store. Elle ne contient ni publicité ni achat intégré.</p>
@@ -294,7 +296,7 @@
     <h3>11. Contact</h3>
     <p>Yunjin Games &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
-  <section id="es" lang="es" data-label="Español">
+  <section class="policy" id="es" lang="es" data-label="Español">
     <h2 class="lang">Política de privacidad &mdash; HELIOS: FRONTIER VR</h2>
     <p class="updated">Última actualización: 18 de diciembre de 2026</p>
     <p>Esta política se aplica a <strong>HELIOS: FRONTIER VR</strong> («la Aplicación»), un juego para un jugador de combate espacial en cabina para Meta Quest, desarrollado por Yunjin Games («el Desarrollador»). La Aplicación se vende en la Meta Horizon Store. No tiene anuncios ni compras dentro de la aplicación.</p>
@@ -346,5 +348,30 @@
     <p>Yunjin Games &middot; <a href="mailto:ferg7979biz@gmail.com">ferg7979biz@gmail.com</a></p>
   </section>
   
+<script>
+// 언어 단추: 누른 언어만 보인다(스크립트가 없으면 여섯 언어가 차례로 다 보이고 단추는 그 자리로 건너뛴다).
+// 처음 언어 = 주소 끝 #ko 같은 것 → 브라우저 언어 → 영어. 맨 위 요약 상자(영어)는 늘 보인다.
+(function () {
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section.policy'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('#langs a'));
+  if (!secs.length) return;
+  document.documentElement.classList.add('js');
+  var have = secs.map(function (s) { return s.lang; });
+  function show(lang) {
+    if (have.indexOf(lang) < 0) lang = 'en';
+    secs.forEach(function (s) { s.hidden = s.lang !== lang; });
+    links.forEach(function (a) { a.classList.toggle('on', a.hreflang === lang); });
+    return lang;
+  }
+  var want = (location.hash || '').slice(1);
+  if (have.indexOf(want) < 0) {
+    want = 'en';
+    var langs = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < langs.length; i++) { var l = (langs[i] || '').slice(0, 2).toLowerCase(); if (have.indexOf(l) >= 0) { want = l; break; } }
+  }
+  show(want);
+  links.forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var l = show(a.hreflang); history.replaceState(null, '', '#' + l); }); });
+})();
+</script>
 </body>
 </html>
